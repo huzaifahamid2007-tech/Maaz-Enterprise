@@ -1,12 +1,13 @@
 
 import React from 'react';
-import { Link } from 'react-router-dom';
+
 
 import HeroImage from '../assets/images/bk.jpg';
 
 function Home() {
   return (
     <>
+    
       <section
         className="maaz-hero"
         style={{ backgroundImage: `url(${HeroImage})` }}
