@@ -2,12 +2,12 @@
 import React from 'react';
 
 
-import HeroImage from '../assets/images/bk.jpg';
+import HeroImage from '../assets/Images/bk.jpg';
 
 function Home() {
   return (
     <>
-    
+
       <section
         className="maaz-hero"
         style={{ backgroundImage: `url(${HeroImage})` }}
