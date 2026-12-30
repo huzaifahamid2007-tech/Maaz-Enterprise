@@ -1,79 +1,88 @@
 
-import React from 'react';
-import { NavLink } from 'react-router-dom';
-import Emblem from '../assets/Images/emblem.png'
+
+import { useState } from "react";
+import { NavLink, Link } from "react-router-dom";
+import Emblem from "../assets/Images/emblem.png";
+
 
 function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+
+  const navClass = ({ isActive }) =>
+    `nav-link ${isActive ? "active" : ""}`;
+
   return (
-    <nav className="navbar navbar-expand-lg maaz-navbar sticky-top">
+    <nav className="navbar navbar-expand-lg maaz-navbar">
       <div className="container">
 
-      <NavLink to="/" className="navbar-brand maaz-brand">
+        <Link to="/" className="navbar-brand maaz-brand" onClick={closeMenu}>
+          <img src={Emblem} alt="Maaz Enterprise" className="maaz-emblem" />
 
-        <img
-        src={Emblem}
-        alt="Maaz Emblem"
-        className="maaz-emblem"
-        />
-
-        <div className="maaz-brand-text">
-          <h3>MAAZ ENTERPRISE</h3>
-          <span>LPG DISTRIBUTORS</span>
-        </div>
-
-      </NavLink>
-
-
+          <div className="maaz-brand-text">
+            <h3>MAAZ ENTERPRISE</h3>
+            <span>LPG DISTRIBUTORS</span>
+          </div>
+        </Link>
 
         <button
-          className="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#maazMenu"
-          aria-controls="maazMenu"
-          aria-expanded="false"
+          className="maaz-menu-toggle"
+          onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
         >
-          <span className="navbar-toggler-icon"></span>
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
 
-        <div className="collapse navbar-collapse" id="maazMenu">
-
+        <div className={`maaz-nav-menu ${menuOpen ? "show" : ""}`}>
           <ul className="navbar-nav ms-auto align-items-lg-center">
 
             <li className="nav-item">
-             <a className="nav-link" href="#home">Home</a>
+              <NavLink to="/about" className={navClass} onClick={closeMenu}>
+                About Us
+              </NavLink>
             </li>
 
             <li className="nav-item">
-             <a className="nav-link" href="#about">About Us</a>
+              <NavLink to="/products" className={navClass} onClick={closeMenu}>
+                Products
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link" href="#services">Services</a>
+              <NavLink to="/industries" className={navClass} onClick={closeMenu}>
+                Industries
+              </NavLink>
             </li>
 
             <li className="nav-item">
-             <a className="nav-link" href="#industry-focus">Industry Focus</a>
+              <NavLink to="/solutions" className={navClass} onClick={closeMenu}>
+                Solutions
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link" href="#safety">Safety</a>
+              <NavLink to="/safety" className={navClass} onClick={closeMenu}>
+                Safety
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link" href="#partners">Partners</a>
-            </li>
-
-            <li className="nav-item ms-lg-3">
-              <a className="btn maaz-contact-btn" href="#contact">
+              <NavLink
+                to="/contact"
+                className="nav-link maaz-nav-contact"
+                onClick={closeMenu}
+              >
                 Contact Us
-              </a>
+              </NavLink>
             </li>
 
           </ul>
-
         </div>
+
       </div>
     </nav>
   );

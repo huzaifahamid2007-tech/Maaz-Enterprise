@@ -1,24 +1,26 @@
-import React from 'react';
+
+import { Link } from "react-router-dom";
+
 
 function Footer() {
   return (
     <footer className="maaz-footer">
+
       <div className="container">
+        <div className="row g-5">
 
-        <div className="row g-4">
-
-          {/* COMPANY INFO */}
+          {/* BRAND */}
           <div className="col-lg-4 col-md-6">
             <div className="footer-brand">
-              <h3>MAAZ ENTERPRISE<span>.</span></h3>
-              <small>LPG DISTRIBUTORS</small>
+              <h2>MAAZ ENTERPRISE</h2>
+              <span>LPG DISTRIBUTORS</span>
             </div>
 
             <p className="footer-description">
-              Powering Businesses. Delivering Confidence.
-              Quality LPG Distribution | Reliable Supply | Safety First.
+              Committed to providing LPG distribution solutions
+              with a focus on reliability, responsible handling
+              and customer service.
             </p>
-
           </div>
 
           {/* QUICK LINKS */}
@@ -26,60 +28,51 @@ function Footer() {
             <h4>Quick Links</h4>
 
             <ul className="footer-links">
-              <li><a href="#home">Home</a></li>
-              <li><a href="#about">About Us</a></li>
-              <li><a href="#services">Services</a></li>
-              <li><a href="#industry">Industry Focus</a></li>
+              <li><Link to="/">Home</Link></li>
+              <li><Link to="/about">About Us</Link></li>
+              <li><Link to="/products">Products</Link></li>
+              <li><Link to="/industries">Industries</Link></li>
             </ul>
           </div>
 
-          {/* OUR SERVICES */}
+          {/* EXPLORE */}
           <div className="col-lg-3 col-md-6">
-            <h4>Our Services</h4>
+            <h4>Explore</h4>
 
             <ul className="footer-links">
-              <li><a href="#services">LPG Distribution</a></li>
-              <li><a href="#services">Fast LPG Refilling</a></li>
-              <li><a href="#services">Quality LPG Supply</a></li>
-              <li><a href="#services">B2B Energy Solutions</a></li>
+              <li><Link to="/solutions">Our Solutions</Link></li>
+              <li><Link to="/safety">Safety</Link></li>
+              <li><Link to="/contact">Contact Us</Link></li>
             </ul>
           </div>
 
           {/* CONTACT */}
           <div className="col-lg-3 col-md-6">
-            <h4>Contact Information</h4>
+            <h4>Get in Touch</h4>
 
             <ul className="footer-contact">
-              <li>
-                <i className="bi bi-telephone"></i>
-                Add Phone Number
-              </li>
-
-              <li>
-                <i className="bi bi-envelope"></i>
-                Add Email Address
-              </li>
-
-              <li>
-                <i className="bi bi-geo-alt"></i>
-                Add Business Address
-              </li>
+              <li>Phone: Add your official number</li>
+              <li>Email: Add your official email</li>
+              <li>Address: Add your business address</li>
             </ul>
+
+            <Link to="/contact" className="footer-contact-btn">
+              Contact Our Team
+            </Link>
           </div>
 
         </div>
 
         <div className="footer-bottom">
           <p>
-            © {new Date().getFullYear()} Maaz Enterprise. All Rights Reserved.
+            © {new Date().getFullYear()} Maaz Enterprise.
+            All Rights Reserved.
           </p>
 
-          <a href="#home">
-            Back to Top <i className="bi bi-arrow-up"></i>
-          </a>
+          <p>Quality LPG Distribution</p>
         </div>
-
       </div>
+
     </footer>
   );
 }

@@ -1,26 +1,37 @@
-import React from 'react';
-import Navbar from './Components/Navbar';
 
-import Home from './Components/Home';
-import About from './Components/About';
-import Services from './Components/Services';
-import IndustryFocus from './Components/IndustryFocus';
-import Safety from './Components/Safety';
-import Partners from './Components/Partners';
-import Contact from './Components/Contact';
+import { Routes, Route } from 'react-router-dom';
+import './App.css';
+
+import Navbar from './Components/Navbar';
+import Footer from './Components/Footer';
+
+import Home from './Components/Pages/Home';
+import About from './Components/Pages/About';
+import Products from './Components/Pages/Products';
+import Industries from './Components/Pages/Industries';
+import Solution from './Components/Pages/Solutions';
+import Safety from './Components/Pages/Safety';
+
+import Contact from './Components/Pages/Contact';
 
 function App() {
   return (
     <>
       <Navbar />
 
-      <div id="home"><Home /></div>
-      <div id="about"><About /></div>
-      <div id="services"><Services /></div>
-      <div id="industry-focus"><IndustryFocus /></div>
-      <div id="safety"><Safety /></div>
-      <div id="partners"><Partners /></div>
-      <div id="contact"><Contact /></div>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/industries" element={<Industries />} />
+        <Route path="/solutions" element={<Solution />} />
+        <Route path="/safety" element={<Safety />} />
+        <Route path="*" element={<Home />} />
+        
+      </Routes>
+
+      <Footer />
     </>
   );
 }
