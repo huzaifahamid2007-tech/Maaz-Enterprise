@@ -1,6 +1,6 @@
 
 import { Link } from "react-router-dom";
-import CylinderImage from "../../assets/Images/WhatsApp Image 2026-12-29 at 3.39.42 Am.jpeg";
+import CylinderImage from "../../assets/Images/imgh.jpeg";
 
 
 const products = [
