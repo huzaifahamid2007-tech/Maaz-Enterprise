@@ -1,6 +1,6 @@
 
 import { Link } from "react-router-dom";
-import CylinderImage from "../../assets/imgh.jpeg";
+import CylinderImage from "../../assets/Images/imgh.jpeg";
 
 
 function Home() {
