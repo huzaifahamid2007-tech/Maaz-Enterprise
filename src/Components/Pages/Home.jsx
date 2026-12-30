@@ -1,7 +1,7 @@
 
 import { Link } from "react-router-dom";
 import CylinderImage from "../../assets/Images/imgh.jpeg";
-
+import Fon from "../../assets/Images/Fon.jpeg";
 
 function Home() {
   return (
@@ -74,7 +74,7 @@ function Home() {
             <div className="col-lg-5">
               <div className="maaz-about-image">
                 <div className="about-blue-shape"></div>
-                <img src={StoveImage} alt="LPG Gas Stove" />
+                <img src={Fon} alt="LPG Gas Stove" />
               </div>
             </div>
 
