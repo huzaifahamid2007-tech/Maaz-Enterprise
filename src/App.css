@@ -2077,3 +2077,525 @@
     margin-top: 40px;
   }
 }
+
+
+
+/* =====================================
+   MAAZ ENTERPRISE - PREMIUM POLISH
+===================================== */
+
+:root {
+  --navy: #12365A;
+  --blue: #0879B9;
+  --cyan: #20A6C7;
+  --light-blue: #EFF7FC;
+  --text: #26384A;
+  --gold: #D9B66F;
+}
+
+/* GLOBAL FINISHING */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: 85px;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  transition: all 0.3s ease;
+}
+
+::selection {
+  background: var(--blue);
+  color: #fff;
+}
+
+/* NAVBAR POLISH */
+
+.maaz-navbar {
+  padding: 12px 0;
+  border-bottom: 1px solid #edf1f5;
+  transition: all 0.3s ease;
+}
+
+.maaz-navbar .nav-link {
+  position: relative;
+}
+
+.maaz-navbar .nav-link:not(.maaz-nav-contact)::after {
+  content: "";
+  position: absolute;
+  left: 13px;
+  bottom: 5px;
+  width: 0;
+  height: 2px;
+  background: var(--cyan);
+  transition: width 0.3s ease;
+}
+
+.maaz-navbar .nav-link:hover::after,
+.maaz-navbar .nav-link.active::after {
+  width: calc(100% - 26px);
+}
+
+.maaz-emblem {
+  transition: transform 0.3s ease;
+}
+
+.maaz-brand:hover .maaz-emblem {
+  transform: scale(1.06);
+}
+
+.maaz-navbar .maaz-nav-contact {
+  border-radius: 5px;
+  box-shadow: 0 5px 14px rgba(8, 121, 185, 0.15);
+}
+
+/* HERO SECTION */
+
+.maaz-hero {
+  min-height: 590px;
+  position: relative;
+  background:
+    radial-gradient(
+      circle at 85% 45%,
+      rgba(32, 166, 199, 0.13),
+      transparent 30%
+    ),
+    linear-gradient(115deg, #f7fbfe, #eaf5fb);
+}
+
+.maaz-hero-container {
+  gap: 45px;
+}
+
+.maaz-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.maaz-hero h1 {
+  letter-spacing: -2.5px;
+  line-height: 1.04;
+}
+
+.maaz-hero-content p {
+  color: #536273;
+  max-width: 460px;
+}
+
+.maaz-hero-image img {
+  max-height: 460px;
+  filter: drop-shadow(0 18px 20px rgba(18, 54, 90, 0.10));
+  transition: transform 0.5s ease;
+}
+
+.maaz-hero-image img:hover {
+  transform: translateY(-8px) scale(1.025);
+}
+
+/* BUTTONS */
+
+.maaz-btn-primary,
+.maaz-btn-outline {
+  border-radius: 5px;
+  padding: 14px 26px;
+  letter-spacing: 0.2px;
+}
+
+.maaz-btn-primary {
+  box-shadow: 0 7px 18px rgba(8, 121, 185, 0.16);
+}
+
+.maaz-btn-primary:hover,
+.maaz-btn-outline:hover {
+  transform: translateY(-3px);
+}
+
+/* FEATURES */
+
+.maaz-features {
+  background: #fff;
+  padding: 28px 0;
+  box-shadow: 0 8px 25px rgba(18, 54, 90, 0.035);
+}
+
+.feature-item {
+  min-height: 65px;
+}
+
+.feature-item span {
+  transition: transform 0.3s ease;
+}
+
+.feature-item:hover span {
+  transform: translateY(-4px);
+}
+
+/* ABOUT SECTION */
+
+.maaz-about {
+  padding: 100px 0;
+}
+
+.maaz-about-image {
+  padding: 0 30px 20px 0;
+}
+
+.maaz-about-image img {
+  border-radius: 5px;
+  box-shadow: 0 18px 40px rgba(18, 54, 90, 0.13);
+  transition: transform 0.4s ease;
+}
+
+.maaz-about-image:hover img {
+  transform: scale(1.02);
+}
+
+.about-blue-shape {
+  border-radius: 5px;
+}
+
+.maaz-about-content h2,
+.maaz-products h2 {
+  line-height: 1.2;
+}
+
+/* PRODUCTS SECTION */
+
+.maaz-products {
+  padding: 95px 0;
+  background:
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(32, 166, 199, 0.08),
+      transparent 30%
+    ),
+    #EFF7FC;
+}
+
+.maaz-product-image img {
+  max-height: 350px;
+  transition: transform 0.4s ease;
+}
+
+.maaz-product-image:hover img {
+  transform: scale(1.035);
+}
+
+.cylinder-sizes span {
+  border: 1px solid #cfe2ee;
+  transition: all 0.3s ease;
+}
+
+.cylinder-sizes span:hover {
+  background: var(--navy);
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* INDUSTRIES SECTION */
+
+.maaz-industries {
+  padding: 85px 0;
+  background: linear-gradient(120deg, #102f50, #075a91);
+}
+
+.industry-card {
+  border: 1px solid rgba(255,255,255,0.55);
+  border-radius: 6px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.industry-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* SOLUTIONS SECTION */
+
+.maaz-solutions {
+  padding: 70px 0;
+}
+
+.solution-item {
+  padding: 25px 35px;
+}
+
+.solution-icon {
+  min-width: 48px;
+  color: var(--blue);
+  transition: transform 0.3s ease;
+}
+
+.solution-item:hover .solution-icon {
+  transform: translateY(-5px);
+}
+
+.solution-item a {
+  display: inline-block;
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+}
+
+.solution-item a:hover {
+  border-color: var(--cyan);
+}
+
+/* INNER PAGE HERO POLISH */
+
+.products-hero,
+.industries-hero,
+.solutions-hero,
+.safety-hero,
+.contact-hero {
+  position: relative;
+}
+
+.products-hero,
+.industries-hero,
+.solutions-hero {
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(32, 166, 199, 0.12),
+      transparent 28%
+    ),
+    linear-gradient(115deg, #f4f9fc, #e5f2fa);
+}
+
+.products-hero h1,
+.industries-hero h1,
+.solutions-hero h1,
+.safety-hero h1,
+.contact-hero h1 {
+  letter-spacing: -1.5px;
+}
+
+/* INNER PAGE CARDS */
+
+.product-card,
+.industry-detail-card,
+.solution-card,
+.safety-card,
+.commitment-card {
+  border-radius: 7px;
+  box-shadow: 0 7px 25px rgba(18, 54, 90, 0.045);
+}
+
+.product-card:hover,
+.industry-detail-card:hover,
+.solution-card:hover,
+.safety-card:hover,
+.commitment-card:hover {
+  border-color: #c9e1ee;
+}
+
+/* ABOUT PAGE */
+
+.about-intro,
+.about-values,
+.about-approach {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.about-direction,
+.about-commitment {
+  background: #f4f8fb;
+}
+
+.value-column,
+.direction-column {
+  transition: background 0.3s ease;
+}
+
+.about-contact,
+.industries-cta,
+.solutions-cta {
+  background: linear-gradient(115deg, #102f50, #123f68);
+}
+
+/* SAFETY PAGE */
+
+.safety-card {
+  border-radius: 7px;
+}
+
+.safety-icon {
+  transition: transform 0.3s ease;
+}
+
+.safety-card:hover .safety-icon {
+  transform: scale(1.08);
+}
+
+/* CONTACT PAGE */
+
+.contact-form-box {
+  border-radius: 7px;
+  box-shadow: 0 12px 35px rgba(18, 54, 90, 0.06);
+}
+
+.contact-form-box input,
+.contact-form-box select,
+.contact-form-box textarea {
+  border-radius: 5px;
+}
+
+.contact-submit {
+  border-radius: 5px;
+  box-shadow: 0 6px 16px rgba(8, 121, 185, 0.15);
+}
+
+/* FOOTER */
+
+.maaz-footer {
+  background: linear-gradient(125deg, #0c2742, #102d4b);
+}
+
+.footer-links a {
+  display: inline-block;
+}
+
+.footer-contact-btn {
+  border-radius: 5px;
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+
+@media (max-width: 991px) {
+  .maaz-hero {
+    padding: 55px 0 35px;
+  }
+
+  .maaz-hero-container {
+    gap: 20px;
+  }
+
+  .maaz-hero-image img {
+    max-height: 350px;
+  }
+
+  .maaz-about,
+  .maaz-products {
+    padding: 70px 0;
+  }
+
+  .solution-item {
+    padding: 25px 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .maaz-hero {
+    min-height: auto;
+  }
+
+  .maaz-hero h1 {
+    font-size: 46px;
+  }
+
+  .maaz-hero-content {
+    padding-top: 30px;
+  }
+
+  .maaz-hero-image img {
+    max-height: 280px;
+  }
+
+  .maaz-about,
+  .maaz-products,
+  .maaz-industries,
+  .maaz-solutions {
+    padding: 60px 0;
+  }
+
+  .maaz-about-image {
+    padding: 0 15px 15px 0;
+  }
+
+  .maaz-about-image img {
+    height: 250px;
+  }
+
+  .feature-item {
+    padding: 15px 20px;
+  }
+
+  .industry-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .solution-item {
+    gap: 15px;
+  }
+
+  .products-cta .container,
+  .about-contact .container,
+  .industries-cta .container,
+  .solutions-cta .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .products-cta h2,
+  .about-contact h2,
+  .industries-cta h2,
+  .solutions-cta h2 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .maaz-hero h1 {
+    font-size: 42px;
+    letter-spacing: -1.5px;
+  }
+
+  .maaz-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .maaz-hero-buttons a {
+    text-align: center;
+  }
+
+  .cylinder-sizes {
+    justify-content: center;
+  }
+}
+
+/* ACCESSIBILITY */
+
+.maaz-btn-primary:focus-visible,
+.maaz-btn-outline:focus-visible,
+.maaz-navbar a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
